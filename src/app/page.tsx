@@ -1,7 +1,6 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import HeroBillboardTestimonial from '@/components/sections/hero/HeroBillboardTestimonial';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
@@ -10,33 +9,40 @@ import PricingCardThree from '@/components/sections/pricing/PricingCardThree';
 import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import FooterCard from '@/components/sections/footer/FooterCard';
+import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import { CheckCircle, TrendingUp, Zap, DollarSign, Phone, Sparkles, Facebook, Linkedin, Instagram, Mail } from 'lucide-react';
 
-export default function LandingPage() {
+const navItems = [
+  { name: "Home", id: "/" },
+  { name: "About", id: "about" },
+  { name: "Features", id: "features" },
+  { name: "Pricing", id: "pricing" },
+  { name: "Contact", id: "contact" }
+];
+
+const navButton = {
+  text: "Get Started",  href: "pricing"
+};
+
+export default function Home() {
   return (
     <ThemeProvider
-      defaultButtonVariant="icon-arrow"
-      defaultTextAnimation="reveal-blur"
-      borderRadius="soft"
-      contentWidth="mediumLarge"
-      sizing="largeSizeMediumTitles"
-      background="noiseDiagonalGradient"
-      cardStyle="subtle-shadow"
-      primaryButtonStyle="primary-glow"
+      defaultButtonVariant="text-stagger"
+      defaultTextAnimation="entrance-slide"
+      borderRadius="rounded"
+      contentWidth="medium"
+      sizing="medium"
+      background="circleGradient"
+      cardStyle="glass-elevated"
+      primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
-      headingFontWeight="semibold"
+      headingFontWeight="normal"
     >
       <div id="nav" data-section="nav">
         <NavbarStyleCentered
+          navItems={navItems}
+          button={navButton}
           brandName="LeadDock"
-          navItems={[
-            { name: "How It Works", id: "features" },
-            { name: "Pricing", id: "pricing" },
-            { name: "Why Contractors Choose Us", id: "about" },
-            { name: "Questions?", id: "faq" },
-            { name: "See Results", id: "testimonials" }
-          ]}
-          button={{ text: "Get Started Now", href: "#pricing" }}
         />
       </div>
 
@@ -47,28 +53,29 @@ export default function LandingPage() {
           tag="48-Hour Delivery"
           tagAnimation="slide-up"
           imageSrc="http://img.b2bpic.net/free-photo/portrait-mechanics-workshop_329181-11826.jpg"
-          imageAlt="Construction crew actively working on a roofing project"
+          imageAlt="construction crew working jobsite action"
           mediaAnimation="slide-up"
-          background={{ variant: "glowing-orb" }}
           testimonials={[
             {
               name: "Mike Torres",              handle: "Roofing Business Owner",              testimonial: "Got 8 jobs booked in the first month. This thing actually works.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg",              imageAlt: "male contractor portrait professional headshot"
             },
             {
               name: "Sarah Chen",              handle: "HVAC Contractor",              testimonial: "No contracts, no games. I own my site and I'm getting real leads. Best $1,000 I spent.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg",              imageAlt: "female contractor business owner portrait"
             },
             {
               name: "James Rivera",              handle: "Landscaping Company",              testimonial: "Finally a website guy who speaks plain English and delivers on time. Highly recommend.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-man-suit-cloakroom_171337-19180.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-man-suit-cloakroom_171337-19180.jpg",              imageAlt: "male business owner portrait photograph"
             },
             {
               name: "David Kim",              handle: "Electrical Contractor",              testimonial: "Tired of paying agencies that ghost you? This is different. Real support, real results.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/chairman-advisory-board-transmits-potential-company-expansion-plans_482257-89706.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/chairman-advisory-board-transmits-potential-company-expansion-plans_482257-89706.jpg",              imageAlt: "diverse contractor team portrait"
             }
           ]}
-          buttons={[{ text: "See Your Website in 48 Hours", href: "#pricing" }]}
+          buttons={[
+            { text: "See Your Website in 48 Hours", href: "pricing" }
+          ]}
           buttonAnimation="slide-up"
           useInvertedBackground={false}
         />
@@ -84,7 +91,7 @@ export default function LandingPage() {
           subdescription="48 form submissions in 90 days"
           icon={TrendingUp}
           imageSrc="http://img.b2bpic.net/free-vector/flat-business-landing-page-template_23-2148236574.jpg"
-          imageAlt="Before and after comparison of contractor website transformation"
+          imageAlt="before after website comparison split"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
         />
@@ -97,19 +104,19 @@ export default function LandingPage() {
           features={[
             {
               id: "1",              title: "Your Real Work Gets Seen",              tags: ["Photography", "Credibility"],
-              imageSrc: "http://img.b2bpic.net/free-psd/car-sharing-service-landing-page-template_23-2150501995.jpg",              imageAlt: "Mobile responsive website showing contractor portfolio"
+              imageSrc: "http://img.b2bpic.net/free-psd/car-sharing-service-landing-page-template_23-2150501995.jpg",              imageAlt: "mobile phone responsive website design"
             },
             {
               id: "2",              title: "Calls Start Coming In",              tags: ["Lead Generation", "Proven"],
-              imageSrc: "http://img.b2bpic.net/free-photo/african-american-woman-using-mobile-phone_53876-96643.jpg",              imageAlt: "Phone displaying incoming customer calls"
+              imageSrc: "http://img.b2bpic.net/free-photo/african-american-woman-using-mobile-phone_53876-96643.jpg",              imageAlt: "phone ringing incoming calls business"
             },
             {
               id: "3",              title: "You Track Every Lead",              tags: ["Analytics", "Transparent"],
-              imageSrc: "http://img.b2bpic.net/free-photo/modern-work-environment-empty-office-business-industry-enterprise-culture_482257-118995.jpg",              imageAlt: "Analytics dashboard showing lead metrics"
+              imageSrc: "http://img.b2bpic.net/free-photo/modern-work-environment-empty-office-business-industry-enterprise-culture_482257-118995.jpg",              imageAlt: "analytics dashboard metrics reporting"
             },
             {
               id: "4",              title: "Goes Live in 48 Hours",              tags: ["Speed", "Guaranteed"],
-              imageSrc: "http://img.b2bpic.net/free-vector/startup-landing-page_23-2148150495.jpg",              imageAlt: "Fast launch indicator"
+              imageSrc: "http://img.b2bpic.net/free-vector/startup-landing-page_23-2148150495.jpg",              imageAlt: "rocket launch speed fast action"
             }
           ]}
           animationType="slide-up"
@@ -141,13 +148,13 @@ export default function LandingPage() {
           plans={[
             {
               id: "1",              price: "$1,000",              name: "Website Launch",              badge: "One-Time Cost",              badgeIcon: Sparkles,
-              buttons: [{ text: "Get Started", href: "#contact" }],
+              buttons: [{ text: "Get Started", href: "contact" }],
               features: [
                 "Your real photos. Your crew. Your work.",                "Professional website design",                "Mobile responsive - works on all devices",                "Real domain name - you own it",                "48-hour launch guarantee",                "Google optimized for local search",                "Lead tracking dashboard",                "Form submissions to email"
               ]
             },
             {
-              id: "2",              price: "$100/mo",              name: "Website Management",              buttons: [{ text: "Add Management", href: "#contact" }],
+              id: "2",              price: "$100/mo",              name: "Website Management",              buttons: [{ text: "Add Management", href: "contact" }],
               features: [
                 "All Launch features included",                "Monthly SEO optimization",                "Software updates and security patches",                "Email support (48-hour response)",                "Performance monitoring",                "Monthly report of leads and calls",                "Minor content updates",                "Cancel anytime, no penalty"
               ]
@@ -221,8 +228,8 @@ export default function LandingPage() {
           ]}
           textboxLayout="default"
           faqsAnimation="slide-up"
-          useInvertedBackground={false}
           animationType="smooth"
+          useInvertedBackground={false}
         />
       </div>
 
