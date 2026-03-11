@@ -77,6 +77,7 @@ export default function Home() {
             { text: "See Your Website in 48 Hours", href: "pricing" }
           ]}
           buttonAnimation="slide-up"
+          background={{ variant: "glowing-orb" }}
           useInvertedBackground={false}
         />
       </div>
