@@ -58,19 +58,19 @@ export default function Home() {
           testimonials={[
             {
               name: "Mike Torres",              handle: "Roofing Business Owner",              testimonial: "Got 8 jobs booked in the first month. This thing actually works.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg",              imageAlt: "male contractor portrait professional headshot"
+              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg?_wi=1",              imageAlt: "male contractor portrait professional headshot"
             },
             {
               name: "Sarah Chen",              handle: "HVAC Contractor",              testimonial: "No contracts, no games. I own my site and I'm getting real leads. Best $1,000 I spent.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg",              imageAlt: "female contractor business owner portrait"
+              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg?_wi=1",              imageAlt: "female contractor business owner portrait"
             },
             {
               name: "James Rivera",              handle: "Landscaping Company",              testimonial: "Finally a website guy who speaks plain English and delivers on time. Highly recommend.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-man-suit-cloakroom_171337-19180.jpg",              imageAlt: "male business owner portrait photograph"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-man-suit-cloakroom_171337-19180.jpg?_wi=1",              imageAlt: "male business owner portrait photograph"
             },
             {
               name: "David Kim",              handle: "Electrical Contractor",              testimonial: "Tired of paying agencies that ghost you? This is different. Real support, real results.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/chairman-advisory-board-transmits-potential-company-expansion-plans_482257-89706.jpg",              imageAlt: "diverse contractor team portrait"
+              imageSrc: "http://img.b2bpic.net/free-photo/chairman-advisory-board-transmits-potential-company-expansion-plans_482257-89706.jpg?_wi=1",              imageAlt: "diverse contractor team portrait"
             }
           ]}
           buttons={[
@@ -173,22 +173,22 @@ export default function Home() {
           description="Not stock testimonials. Real contractors who have used LeadDock and boosted their business."
           testimonials={[
             {
-              id: "1",              name: "Marcus Johnson",              role: "Roofing Company Owner",              testimonial: "Closed 12 jobs in the first 60 days. My phone has not stopped ringing. This paid for itself on day one.",              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg",              imageAlt: "Marcus Johnson"
+              id: "1",              name: "Marcus Johnson",              role: "Roofing Company Owner",              testimonial: "Closed 12 jobs in the first 60 days. My phone has not stopped ringing. This paid for itself on day one.",              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg?_wi=2",              imageAlt: "Marcus Johnson"
             },
             {
-              id: "2",              name: "Elena Rodriguez",              role: "HVAC Technician",              testimonial: "I've been burned by agencies before. This is totally different. They gave me my site, my data, my everything. No games.",              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg",              imageAlt: "Elena Rodriguez"
+              id: "2",              name: "Elena Rodriguez",              role: "HVAC Technician",              testimonial: "I've been burned by agencies before. This is totally different. They gave me my site, my data, my everything. No games.",              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg?_wi=2",              imageAlt: "Elena Rodriguez"
             },
             {
-              id: "3",              name: "Tom Hayes",              role: "Plumbing Business",              testimonial: "48 hours and my site was live. 48 hours after that, first call came in. These guys understand what contractors actually need.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-man-suit-cloakroom_171337-19180.jpg",              imageAlt: "Tom Hayes"
+              id: "3",              name: "Tom Hayes",              role: "Plumbing Business",              testimonial: "48 hours and my site was live. 48 hours after that, first call came in. These guys understand what contractors actually need.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-cheerful-man-suit-cloakroom_171337-19180.jpg?_wi=2",              imageAlt: "Tom Hayes"
             },
             {
-              id: "4",              name: "Patricia Lewis",              role: "Landscaping Owner",              testimonial: "Finally someone who speaks plain English and doesn't try to upsell me every other week. Highly recommend to any contractor tired of BS.",              imageSrc: "http://img.b2bpic.net/free-photo/chairman-advisory-board-transmits-potential-company-expansion-plans_482257-89706.jpg",              imageAlt: "Patricia Lewis"
+              id: "4",              name: "Patricia Lewis",              role: "Landscaping Owner",              testimonial: "Finally someone who speaks plain English and doesn't try to upsell me every other week. Highly recommend to any contractor tired of BS.",              imageSrc: "http://img.b2bpic.net/free-photo/chairman-advisory-board-transmits-potential-company-expansion-plans_482257-89706.jpg?_wi=2",              imageAlt: "Patricia Lewis"
             },
             {
-              id: "5",              name: "Robert Chen",              role: "Electrical Contractor",              testimonial: "The ROI is ridiculous. One roofing job covered the entire cost. I'm getting more qualified leads now than I ever did with Google Ads.",              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg",              imageAlt: "Robert Chen"
+              id: "5",              name: "Robert Chen",              role: "Electrical Contractor",              testimonial: "The ROI is ridiculous. One roofing job covered the entire cost. I'm getting more qualified leads now than I ever did with Google Ads.",              imageSrc: "http://img.b2bpic.net/free-photo/foreman-with-arms-crossed_23-2147711019.jpg?_wi=3",              imageAlt: "Robert Chen"
             },
             {
-              id: "6",              name: "Angela Murphy",              role: "Home Repair Business",              testimonial: "Easy to use. Fast results. Fair price. No surprises. That's all a contractor needs. Why are other agencies so complicated?",              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg",              imageAlt: "Angela Murphy"
+              id: "6",              name: "Angela Murphy",              role: "Home Repair Business",              testimonial: "Easy to use. Fast results. Fair price. No surprises. That's all a contractor needs. Why are other agencies so complicated?",              imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-hispanic-woman-standing-with-arms-crossed-gesture-street_839833-26383.jpg?_wi=3",              imageAlt: "Angela Murphy"
             }
           ]}
           animationType="slide-up"
