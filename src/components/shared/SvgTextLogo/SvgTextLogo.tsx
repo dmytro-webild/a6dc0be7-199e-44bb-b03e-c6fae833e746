@@ -1,51 +1,55 @@
-"use client";
+import React from 'react';
 
-import { memo } from "react";
-import useSvgTextLogo from "./useSvgTextLogo";
-import { cls } from "@/lib/utils";
-
-interface SvgTextLogoProps {
-  logoText: string;
-  adjustHeightFactor?: number;
-  verticalAlign?: "top" | "center";
+export interface SvgTextLogoProps {
+  text?: string;
   className?: string;
+  textClassName?: string;
+  fontSize?: number;
+  fontWeight?: number | string;
+  letterSpacing?: number;
+  fill?: string;
+  dominantBaseline?: 'auto' | 'baseline' | 'before-edge' | 'text-before-edge' | 'middle' | 'central' | 'after-edge' | 'text-after-edge' | 'ideographic' | 'alphabetic' | 'hanging' | 'mathematical' | 'inherit';
 }
 
-const SvgTextLogo = memo<SvgTextLogoProps>(function SvgTextLogo({
-  logoText,
-  adjustHeightFactor,
-  verticalAlign = "top",
-  className = "",
-}) {
-  const { svgRef, textRef, viewBox, aspectRatio } = useSvgTextLogo(logoText, false, adjustHeightFactor);
-
-  return (
-    <svg
-      ref={svgRef}
-      viewBox={viewBox}
-      className={cls("w-full", className)}
-      style={{ aspectRatio: aspectRatio }}
-      preserveAspectRatio="none"
-      role="img"
-      aria-label={`${logoText} logo`}
-    >
-      <text
-        ref={textRef}
-        x="0"
-        y={verticalAlign === "center" ? "50%" : "0"}
-        className="font-bold fill-current"
-        style={{
-          fontSize: "20px",
-          letterSpacing: "-0.02em",
-          dominantBaseline: verticalAlign === "center" ? "middle" : "text-before-edge"
-        }}
+const SvgTextLogo = React.forwardRef<SVGSVGElement, SvgTextLogoProps>(
+  (
+    {
+      text = 'Webild',
+      className = '',
+      textClassName = '',
+      fontSize = 24,
+      fontWeight = 700,
+      letterSpacing = 0,
+      fill = 'currentColor',
+      dominantBaseline = 'middle',
+    },
+    ref,
+  ) => {
+    return (
+      <svg
+        ref={ref}
+        className={className}
+        viewBox={`0 0 ${text.length * fontSize * 0.6} ${fontSize * 1.5}`}
+        xmlns="http://www.w3.org/2000/svg"
       >
-        {logoText}
-      </text>
-    </svg>
-  );
-});
+        <text
+          x="50%"
+          y="50%"
+          textAnchor="middle"
+          dominantBaseline={dominantBaseline}
+          className={textClassName}
+          fontSize={fontSize}
+          fontWeight={fontWeight}
+          letterSpacing={letterSpacing}
+          fill={fill}
+        >
+          {text}
+        </text>
+      </svg>
+    );
+  },
+);
 
-SvgTextLogo.displayName = "SvgTextLogo";
+SvgTextLogo.displayName = 'SvgTextLogo';
 
 export default SvgTextLogo;
