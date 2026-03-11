@@ -8,7 +8,7 @@ export interface SvgTextLogoProps {
   fontWeight?: number | string;
   letterSpacing?: number;
   fill?: string;
-  dominantBaseline?: 'auto' | 'middle' | 'before-edge' | 'text-before-edge' | 'central' | 'after-edge' | 'text-after-edge' | 'ideographic' | 'alphabetic' | 'hanging' | 'mathematical' | 'inherit' | 'use-script' | 'no-change' | 'reset-size';
+  dominantBaseline?: 'auto' | 'inherit' | 'alphabetic' | 'hanging' | 'ideographic' | 'mathematical' | 'text-before-edge' | 'middle' | 'central' | 'text-after-edge' | 'use-script' | 'no-change' | 'reset-size';
 }
 
 const SvgTextLogo = React.forwardRef<SVGSVGElement, SvgTextLogoProps>(
